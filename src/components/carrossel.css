@@ -1,0 +1,16 @@
+
+.swiper-slide img {
+    transition: transform .3s ease, opacity .3s ease, filter .3s ease;
+}
+
+.swiper-slide:not(.swiper-slide-active) img {
+    opacity: 0.45;
+    filter: grayscale(60%);
+    transform: scale(0.93);
+}
+
+.swiper-slide.swiper-slide-active img {
+    opacity: 1;
+    filter: none;
+    transform: scale(1);
+}

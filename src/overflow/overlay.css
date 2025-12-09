@@ -1,0 +1,35 @@
+.section-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+
+.section-img {
+  width: 800px; /* ajuste o tamanho */
+  height: auto;
+  border-radius: 10px;
+}
+
+.section-content {
+  max-width: 450px;
+}
+
+.btn-luxo {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #3a2a1a; /* marrom luxo */
+  color: #f8e7c2; /* bege claro */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-luxo:hover {
+  background-color: #e0c28c; /* dourado */
+  color: #1a1a1a; /* preto */
+}
